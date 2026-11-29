@@ -42,8 +42,7 @@
 ## 4. 关键文档索引
 
 - 当前进度看板（交接单）：[docs/STATUS.md](docs/STATUS.md)
-- 项目概览与测试命令：[README.md](README.md)
-- 总体方向与阶段记录：[docs/PLAN.md](docs/PLAN.md)
-- 开发路线图（A/B/C/D 阶段）：[docs/餐厅开发路线图.md](docs/餐厅开发路线图.md)
-- 营业基础玩法设计规格（v0.4）：[docs/营业基础玩法设计规格.md](docs/营业基础玩法设计规格.md)
-- 美术制作与程序接入说明：[docs/art/美术制作与交付说明.md](docs/art/美术制作与交付说明.md)、[docs/art/程序接入说明.md](docs/art/程序接入说明.md)
+- 项目入口概览：[README.md](README.md)
+- 核心设定 ① · 世界观与基础设定：[docs/基础设定.md](docs/基础设定.md)
+- 核心设定 ② · 4 点游戏制作方向（P0 进行中）：[docs/方向重构讨论-星露谷式餐馆.md](docs/方向重构讨论-星露谷式餐馆.md)
+- 旧版试玩归档（代码/测试/美术参考）：[archive/v0.4-hotpot/README.md](archive/v0.4-hotpot/README.md)
